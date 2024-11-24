@@ -1,1 +1,11 @@
-a
+# Documento de Visão do SEIF (Sistema de Gerenciamento de Eventos do IFRN)
+## 1. Objetivo
+O propósito do sistema SEIF é reunir eventos dos campi do IFRN de uma forma visualmente mais confortável para os participantes, facilitando o processo de inscrições dos eventos mantendo acessível ao participante, tudo que estiver no alcance de suas inscrições, como atividades selecionadas, locais, horários e certificados Além disso, participantes terão a possibilidade de se tornarem organizadores, para submeter eventos e monitorá-los. Os administradores terão acesso a todos os eventos criados na plataforma, e serão responsáveis por aceitarem solicitações de organizadores. Os organizadores por sua vez, terão acesso exclusivamente a seus próprios eventos, podendo dar acesso de organizadores para outros participantes, e ter acesso a análises dos percentuais de participação das atividades. No entanto, um organizador cria apenas um evento por ver, necessitando de outra solicitação para criar um outro evento.
+
+## 2. Descrição do Produto
+
+O sistema será desenvolvido e disponibilizado para plataforma web, onde os usuários terão acesso aos eventos ofertados e poderão inscrever-se. Para isso, os participantes deverão realizar autenticação através da plataforma do Suap ou cadastro/login direto, assim poderão se inscrever e realizar demais consultas aos eventos em que está inscrito, dentre as principais estão: cancelamento da inscrição, emitir comprovante de inscrição e acessar/baixar certificados das atividades em que participou. 
+
+Os participantes poderão solicitar permissão para se tornarem organizadores de um evento. Todas as funções correspondentes ao gerenciamento do evento estarão na interface administrativa. Nessa interface, poderão realizar e acompanhar as solicitações de criação do evento; adicionar organizadores do evento; visualizar os participantes ativos dos eventos; visualizar panorama analítico do público participante e desempenho geral dos eventos e; gerenciar o credenciamento de participantes. 
+
+O administrador será responsável por deferir ou não solicitações de usuários que pretendem organizar um evento. Além disso, poderá realizar todas as demandas de um organizador.
