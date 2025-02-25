@@ -1,7 +1,6 @@
 # SEIF - Diagrama Entidade Relacionamento
-![image](images/MODELO_CONCEITUAL_versao2.png)
+![image](images/ERD_SEIF.jpeg)
 <span>Modelo conceitual implementado com a ferramenta brModelo</span>
-
 
 
 
@@ -93,3 +92,5 @@ social_auth_usersocialauth  -->  accounts_participant : user_id
 
 ```
 <span>Modelo lógico implementado com Mermaid Live Editor, com diagrama gerado a partir do DataGrip</span>
+
+
