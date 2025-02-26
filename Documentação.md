@@ -451,10 +451,10 @@ SELECIONAR PERFIL
 ![baixar_certificado](images/diagrama_de_sequencia_baixar_certificados.PNG)
 
 ### Gerenciar Inscrições
-![gerenciar_inscricoes](images/diagrama_de_sequencia_gerenciar_inscrições.PNG)
+![diagrama_de_sequencia_gerenciar_inscrições](https://github.com/user-attachments/assets/b1ad70a0-2ef9-4396-b976-c636ec57a908)
 
 ### Gerenciar Solicitações
-![gerenciar_solicitacoes](images/diagrama_de_sequencia_gerenciar_solicitações.PNG)
+![diagrama_de_sequencia_gerenciar_solicitações](https://github.com/user-attachments/assets/b6306ebf-38b5-477d-ac6f-24c0cdd51a99)
 
 ### Gerenciar Participantes
 ![gerenciar_participantes](images/diagrama_de_sequencia_gerenciar_participantes.PNG)
