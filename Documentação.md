@@ -440,30 +440,30 @@ SELECIONAR PERFIL
 # Diagrama de Sequência
 
 ### Login
-![login](images/sequence_diagram/diagrama_de_sequencia_login.PNG)
+![login](images/diagrama_de_sequencia_login.PNG)
 
 
 ### Criar Evento
-![criar_evento](images/sequence_diagram/diagrama_de_sequencia_criar_evento.PNG)
+![criar_evento](images/diagrama_de_sequencia_criar_evento.PNG)
 
 
 ### Baixar Certificado
-![baixar_certificado](images/sequence_diagram/diagrama_de_sequencia_baixar_certificados.PNG)
+![baixar_certificado](images/diagrama_de_sequencia_baixar_certificados.PNG)
 
 ### Gerenciar Inscrições
-![gerenciar_inscricoes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_inscrições.PNG)
+![gerenciar_inscricoes](images/diagrama_de_sequencia_gerenciar_inscrições.PNG)
 
 ### Gerenciar Solicitações
-![gerenciar_solicitacoes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_solicitações.PNG)
+![gerenciar_solicitacoes](images/diagrama_de_sequencia_gerenciar_solicitações.PNG)
 
 ### Gerenciar Participantes
-![gerenciar_participantes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_participantes.PNG)
+![gerenciar_participantes](images/diagrama_de_sequencia_gerenciar_participantes.PNG)
 
 ### Gerenciar Perfil
-![gerenciar_perfil](images/sequence_diagram/diagrama_de_sequencia_gerenciar_perfil.PNG)
+![gerenciar_perfil](images/diagrama_de_sequencia_gerenciar_perfil.PNG)
 
 ### Pesquisar Evento
-![pesquisar_evento](images/sequence_diagram/diagrama_de_sequencia_pesquisar_evento.PNG)
+![pesquisar_evento](images/diagrama_de_sequencia_pesquisar_evento.PNG)
 
 ### Análise de Dados Estatísticos
-![analise_dados](images/sequence_diagram/diagrama_de_sequencia_analise_dados_estatisticos.PNG)
+![analise_dados](images/diagrama_de_sequencia_analise_dados_estatisticos.PNG)
