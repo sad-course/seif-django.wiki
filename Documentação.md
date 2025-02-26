@@ -102,7 +102,7 @@ social_auth_usersocialauth  -->  accounts_participant : user_id
 --- 
 # Casos de Uso
 
-## CASO DE USO - BAIXAR CERTIFICADOS
+### CASO DE USO - BAIXAR CERTIFICADOS
 **NOME**  
 BAIXAR CERTIFICADOS
 
@@ -146,7 +146,7 @@ AUTENTICAR
 
 ---
 
-## CASO DE USO - Analisar dados Estatísticos dos Eventos
+### CASO DE USO - Analisar dados Estatísticos dos Eventos
 **NOME**  
 Analisar dados Estatísticos dos Eventos
 
@@ -175,7 +175,7 @@ CRIAR EVENTO
 
 ---
 
-## CASO DE USO - AVALIAR SOLICITAÇÕES
+### CASO DE USO - AVALIAR SOLICITAÇÕES
 **NOME**  
 GERENCIAR SOLICITAÇÕES
 
@@ -210,7 +210,7 @@ Avança para o passo 7.
 
 ---
 
-## CASO DE USO - GERENCIAR INSCRIÇÕES EM EVENTOS
+### CASO DE USO - GERENCIAR INSCRIÇÕES EM EVENTOS
 **NOME**  
 GERENCIAR INSCRIÇÕES EM EVENTOS
 
@@ -243,7 +243,7 @@ SELECIONAR EVENTO
 
 ---
 
-## CASO DE USO - Pesquisar Evento
+### CASO DE USO - Pesquisar Evento
 **NOME**  
 Pesquisar Evento
 
@@ -284,7 +284,7 @@ SELECIONAR EVENTO
 
 ---
 
-## CASO DE USO - Criar Evento
+### CASO DE USO - Criar Evento
 **NOME**  
 Criar Evento
 
@@ -330,7 +330,7 @@ GERENCIAR SOLICITAÇÕES
 
 ---
 
-## CASO DE USO - GERENCIAR PARTICIPANTES
+### CASO DE USO - GERENCIAR PARTICIPANTES
 **NOME**  
 GERENCIAR PARTICIPANTES
 
@@ -357,7 +357,7 @@ Organizadores, Administradores
 AUTENTICAR  
 GERENCIAR USUÁRIOS  
 
-## CASO DE USO - GERENCIAR SOLICITAÇÕES DE CRIAÇÃO DE EVENTOS
+### CASO DE USO - GERENCIAR SOLICITAÇÕES DE CRIAÇÃO DE EVENTOS
 **NOME**  
 Gerenciar Solicitações de Criação de Eventos
 
@@ -404,7 +404,7 @@ GERENCIAR SOLICITAÇÕES
 
 ---
 
-## CASO DE USO - GERENCIAR PERFIL
+### CASO DE USO - GERENCIAR PERFIL
 **NOME**  
 Gerenciar Perfil
 
@@ -433,3 +433,37 @@ Retorna ao passo 1.
 **REQUISITOS ASSOCIADOS**  
 AUTENTICAR  
 SELECIONAR PERFIL
+
+
+---
+
+# Diagrama de Sequência
+
+### Login
+![login](images/sequence_diagram/diagrama_de_sequencia_login.PNG)
+
+
+### Criar Evento
+![criar_evento](images/sequence_diagram/diagrama_de_sequencia_criar_evento.PNG)
+
+
+### Baixar Certificado
+![baixar_certificado](images/sequence_diagram/diagrama_de_sequencia_baixar_certificados.PNG)
+
+### Gerenciar Inscrições
+![gerenciar_inscricoes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_inscrições.PNG)
+
+### Gerenciar Solicitações
+![gerenciar_solicitacoes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_solicitações.PNG)
+
+### Gerenciar Participantes
+![gerenciar_participantes](images/sequence_diagram/diagrama_de_sequencia_gerenciar_participantes.PNG)
+
+### Gerenciar Perfil
+![gerenciar_perfil](images/sequence_diagram/diagrama_de_sequencia_gerenciar_perfil.PNG)
+
+### Pesquisar Evento
+![pesquisar_evento](images/sequence_diagram/diagrama_de_sequencia_pesquisar_evento.PNG)
+
+### Análise de Dados Estatísticos
+![analise_dados](images/sequence_diagram/diagrama_de_sequencia_analise_dados_estatisticos.PNG)
